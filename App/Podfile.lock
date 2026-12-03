@@ -1,0 +1,176 @@
+PODS:
+  - Adjust (5.8.1):
+    - Adjust/Adjust (= 5.8.1)
+  - Adjust/Adjust (5.8.1):
+    - AdjustSignature (= 5.8.0)
+  - Adjust/AdjustWebBridge (5.8.2):
+    - AdjustSignature (= 5.8.0)
+  - AdjustSignature (5.8.0)
+  - Capacitor (8.6.2):
+    - CapacitorCordova
+  - CapacitorApp (8.1.2):
+    - Capacitor
+  - CapacitorBrowser (8.0.5):
+    - Capacitor
+  - CapacitorCommunityAdmob (8.4.2):
+    - Capacitor
+    - Google-Mobile-Ads-SDK (= 13.11.0)
+    - GoogleUserMessagingPlatform (~> 3.1)
+    - WebViewNativeUIEngine (< 2.0, >= 1.0.10)
+  - CapacitorCordova (8.6.2)
+  - CapacitorDialog (8.0.1):
+    - Capacitor
+  - CapacitorFilesystem (8.1.5):
+    - Capacitor
+    - IONFilesystemLib (= 2.0.1)
+  - CapacitorHaptics (8.0.2):
+    - Capacitor
+  - CapacitorInappbrowser (2.5.5):
+    - Capacitor
+    - OSInAppBrowserLib (~> 2.3.2)
+  - CapacitorKeyboard (8.0.6):
+    - Capacitor
+  - CapacitorPreferences (8.0.1):
+    - Capacitor
+  - CapacitorScreenOrientation (8.0.2):
+    - Capacitor
+  - CapacitorSplashScreen (8.0.2):
+    - Capacitor
+  - CapacitorToast (8.0.1):
+    - Capacitor
+  - CapgoCapacitorAppTrackingTransparency (8.1.23):
+    - Capacitor
+  - CordovaPlugins (8.6.2):
+    - Adjust (= 5.8.1)
+    - CapacitorCordova
+  - Google-Mobile-Ads-SDK (13.11.0):
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleUserMessagingPlatform (3.1.0)
+  - IONFilesystemLib (2.0.1)
+  - OSInAppBrowserLib (2.3.2)
+  - PurchasesHybridCommon (19.17.0):
+    - RevenueCat (= 5.99.0)
+  - PurchasesHybridCommonUI (19.17.0):
+    - PurchasesHybridCommon (= 19.17.0)
+    - RevenueCatUI (= 5.99.0)
+  - RevenueCat (5.99.0)
+  - RevenuecatPurchasesCapacitor (13.8.0):
+    - Capacitor
+    - PurchasesHybridCommon (= 19.17.0)
+  - RevenuecatPurchasesCapacitorUi (13.8.0):
+    - Capacitor
+    - PurchasesHybridCommonUI (= 19.17.0)
+  - RevenueCatUI (5.99.0):
+    - RevenueCat (= 5.99.0)
+  - WebViewNativeUIEngine (1.0.11)
+
+DEPENDENCIES:
+  - Adjust (~> 5.8.1)
+  - Adjust/AdjustWebBridge (~> 5.8.1)
+  - "Capacitor (from `../../node_modules/@capacitor/ios`)"
+  - "CapacitorApp (from `../../node_modules/@capacitor/app`)"
+  - "CapacitorBrowser (from `../../node_modules/@capacitor/browser`)"
+  - "CapacitorCommunityAdmob (from `../../node_modules/@capacitor-community/admob`)"
+  - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
+  - "CapacitorDialog (from `../../node_modules/@capacitor/dialog`)"
+  - "CapacitorFilesystem (from `../../node_modules/@capacitor/filesystem`)"
+  - "CapacitorHaptics (from `../../node_modules/@capacitor/haptics`)"
+  - "CapacitorInappbrowser (from `../../node_modules/@capacitor/inappbrowser`)"
+  - "CapacitorKeyboard (from `../../node_modules/@capacitor/keyboard`)"
+  - "CapacitorPreferences (from `../../node_modules/@capacitor/preferences`)"
+  - "CapacitorScreenOrientation (from `../../node_modules/@capacitor/screen-orientation`)"
+  - "CapacitorSplashScreen (from `../../node_modules/@capacitor/splash-screen`)"
+  - "CapacitorToast (from `../../node_modules/@capacitor/toast`)"
+  - "CapgoCapacitorAppTrackingTransparency (from `../../node_modules/@capgo/capacitor-app-tracking-transparency`)"
+  - CordovaPlugins (from `../capacitor-cordova-ios-plugins`)
+  - "RevenuecatPurchasesCapacitor (from `../../node_modules/@revenuecat/purchases-capacitor`)"
+  - "RevenuecatPurchasesCapacitorUi (from `../../node_modules/@revenuecat/purchases-capacitor-ui`)"
+  - "WebViewNativeUIEngine (from `../../node_modules/@webview-native-ui/engine`)"
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - Google-Mobile-Ads-SDK
+    - GoogleUserMessagingPlatform
+    - IONFilesystemLib
+    - OSInAppBrowserLib
+    - PurchasesHybridCommon
+    - PurchasesHybridCommonUI
+    - RevenueCat
+    - RevenueCatUI
+
+EXTERNAL SOURCES:
+  Capacitor:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorApp:
+    :path: "../../node_modules/@capacitor/app"
+  CapacitorBrowser:
+    :path: "../../node_modules/@capacitor/browser"
+  CapacitorCommunityAdmob:
+    :path: "../../node_modules/@capacitor-community/admob"
+  CapacitorCordova:
+    :path: "../../node_modules/@capacitor/ios"
+  CapacitorDialog:
+    :path: "../../node_modules/@capacitor/dialog"
+  CapacitorFilesystem:
+    :path: "../../node_modules/@capacitor/filesystem"
+  CapacitorHaptics:
+    :path: "../../node_modules/@capacitor/haptics"
+  CapacitorInappbrowser:
+    :path: "../../node_modules/@capacitor/inappbrowser"
+  CapacitorKeyboard:
+    :path: "../../node_modules/@capacitor/keyboard"
+  CapacitorPreferences:
+    :path: "../../node_modules/@capacitor/preferences"
+  CapacitorScreenOrientation:
+    :path: "../../node_modules/@capacitor/screen-orientation"
+  CapacitorSplashScreen:
+    :path: "../../node_modules/@capacitor/splash-screen"
+  CapacitorToast:
+    :path: "../../node_modules/@capacitor/toast"
+  CapgoCapacitorAppTrackingTransparency:
+    :path: "../../node_modules/@capgo/capacitor-app-tracking-transparency"
+  CordovaPlugins:
+    :path: "../capacitor-cordova-ios-plugins"
+  RevenuecatPurchasesCapacitor:
+    :path: "../../node_modules/@revenuecat/purchases-capacitor"
+  RevenuecatPurchasesCapacitorUi:
+    :path: "../../node_modules/@revenuecat/purchases-capacitor-ui"
+  WebViewNativeUIEngine:
+    :path: "../../node_modules/@webview-native-ui/engine"
+
+SPEC CHECKSUMS:
+  Adjust: f334eb5bdb64c1f55dafb5106f59160f1b27b016
+  AdjustSignature: 0b2c808c9d58e21ff394f4edc7feea70c2ee84fc
+  Capacitor: a74163dfeb1940b630e39d8881ecdf0c2b11e591
+  CapacitorApp: 542f92c179e3e08ed5d787846bcfa1b377e9745e
+  CapacitorBrowser: c54567fdaba0ddb67dad113ad12b8ccb910b0a30
+  CapacitorCommunityAdmob: f1e234788ebd88e08dd851cfd0ff91552795e362
+  CapacitorCordova: 8e68a712e47128cf5b97e88b9c2b406b9b956b22
+  CapacitorDialog: d43769d1245d315ffc931b2ca3d4eea76870798b
+  CapacitorFilesystem: 23beb239d41c889b38be13fe6a7a2f28d8250b62
+  CapacitorHaptics: 4e1e84c2b74fb5918e403fb8f0e73a07d05937df
+  CapacitorInappbrowser: 550ce1a62f024d33a2960f96d4ec4322be966fef
+  CapacitorKeyboard: d96c5f659eb0a33dfc734640252836fa9575e8ad
+  CapacitorPreferences: 0fa33b3affebf12d96358b491ed7c2b39bec3270
+  CapacitorScreenOrientation: df54d5c403b893a6847fd03af276426a23274fe5
+  CapacitorSplashScreen: 120117d1b2264bba31a6e6f998f51e510144dd12
+  CapacitorToast: 0432f40d66143ab56a322095e09740aa2c9a88a5
+  CapgoCapacitorAppTrackingTransparency: b88baa6a03be36be5c6f6ce74bfe76d3ac8590d2
+  CordovaPlugins: 274786cb5d94d441bb6c06ef4fff6530dc7936bf
+  Google-Mobile-Ads-SDK: 09d0868abe43b9f851b7b340a245679f0eafc96c
+  GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
+  IONFilesystemLib: 306469e4c563f61de82d7bca2bbfed9e64d1b2d2
+  OSInAppBrowserLib: c21c8fa3d886654d2f553b9f1bded9d27a0530c7
+  PurchasesHybridCommon: 46a92170257b674766b5ed5366be53c9d1603bbd
+  PurchasesHybridCommonUI: 0e047864cbcb7adfa90d736a7815d4e5ea5c316d
+  RevenueCat: 8e91d216b71708bb2c97be0aa86f47bfdb450655
+  RevenuecatPurchasesCapacitor: 53ae6aa791487e69fe53d031efb0d2c43c9dacf9
+  RevenuecatPurchasesCapacitorUi: d289094ccf202980a74a82eaf2f475e7ecbd594c
+  RevenueCatUI: dc55e7560ba885ba9f8dd703f911b7ff65b677d5
+  WebViewNativeUIEngine: 5ca8e0eb6b5f8b6ba923841b10f1ae08efccea5e
+
+PODFILE CHECKSUM: 62be71fda94aafa9fe4f42e967eddaa756a1daa4
+
+COCOAPODS: 1.17.0
